@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python/
+venv/
+.venv/
+env/
+.env/
+
+# Data and Logs
+*.log
+*.sqlite3
+.DS_Store
+
+# Office Temp Files
+~$*
